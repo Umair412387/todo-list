@@ -37,7 +37,7 @@ input {
   padding: 10px;
   border: 1px solid #ccc;
   border-radius: 8px;
-}
+} 
 
 button {
   padding: 10px 15px;
@@ -59,6 +59,7 @@ ul {
 
 li {
   padding: 10px;
+  max-width: 300px;
   background: #f9f9f9;
   border: 1px solid #ddd;
   border-radius: 8px;
@@ -67,6 +68,40 @@ li {
   justify-content: space-between;
   align-items: center;
 }
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+    input {
+      width: 300px;
+      padding: 6px;
+    }
+    ul {
+      padding: 0;
+    }
+    li {
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      padding: 8px;
+      margin: 6px 0;
+      flex-wrap: wrap;
+      word-wrap: break-word;
+      overflow-wrap: break-word;
+      white-space: pre-wrap;
+    }
+    .text {
+      flex: 1;
+      min-width: 200px;
+      word-break: break-word;
+    }
+    button {
+      margin-left: 5px;
+    }
+
 
 
 
